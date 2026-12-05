@@ -1,10 +1,10 @@
 {
   "license": {
     "name": "ElkDives License",
-    "version": "1.11",
-    "identifier": "ELKDIVES-1.11",
+    "version": "1.6",
+    "identifier": "ELKDIVES-1.6",
     "copyright": "Copyright (c) 2023-2024 ElkDives",
-    "date": "2024-5-19",
+    "date": "2023-12-30",
     "language": "en",
     "permissions": [
       "Modify",
