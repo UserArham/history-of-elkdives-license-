@@ -4,7 +4,7 @@
 
 Copyright © 2024–2026 UserArham. Supporters of the license are welcome.
 
-## Version 3.2 — October 2, 2026
+## Version 3.2 — November 16, 2026
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, subject to the following conditions:
 
