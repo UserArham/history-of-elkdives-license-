@@ -28,7 +28,7 @@ Copyright infringement may be addressed through appropriate legal procedures, in
 
 2.1. Asset Usages
 
-All assets included in the original source are seen as false commercial use. Please refer to the github/dmca repo.
+All assets cloned from the original source are seen as false commercial use. Please refer to the github/dmca repo. Remember, this license is careful about using assets.
 
 2.2. Commercial Use
 
