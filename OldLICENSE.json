@@ -1,0 +1,40 @@
+{
+  "license": {
+    "name": "ElkDives License",
+    "version": "2.0",
+    "identifier": "ELKDIVES-2.0",
+    "copyright": "Copyright (c) 2024-2025 ElkDives",
+    "date": "2025-2-17",
+    "language": "en",
+    "permissions": [
+      "Use",
+      "Copy",
+      "Modify",
+      "Distribute",
+      "Publish",
+      "Commercial use"
+    ],
+    "conditions": [
+      "Include the original copyright notice.",
+      "Include a copy of this license with distributions.",
+      "Clearly document significant modifications.",
+      "Do not misrepresent the original author or project."
+    ],
+    "restrictions": [
+      "Do not claim original authorship of unmodified ElkDives software.",
+      "Do not remove existing copyright notices.",
+      "Do not use the ElkDives name or branding to imply official endorsement without permission."
+    ],
+    "disclaimer": {
+      "warranty": "THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND.",
+      "liability": "THE AUTHORS SHALL NOT BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE SOFTWARE."
+    },
+    "redistribution": {
+      "source": true,
+      "modified_versions": true,
+      "binary": true,
+      "commercial": true,
+      "attribution_required": true
+    }
+  }
+}
